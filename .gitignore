@@ -1,0 +1,75 @@
+# -----------------------------
+# 🔐 ENV FILES (CRITICAL)
+# -----------------------------
+.env
+
+client/.env
+server/.env
+
+# -----------------------------
+# 📦 DEPENDENCIES
+# -----------------------------
+node_modules
+client/node_modules
+server/node_modules
+
+# -----------------------------
+# 🏗 BUILD OUTPUTS
+# -----------------------------
+dist
+build
+client/build
+server/build
+
+# -----------------------------
+# 📄 LOG FILES
+# -----------------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -----------------------------
+# 🗂 CACHE / TEMP FILES
+# -----------------------------
+.cache
+.tmp
+.temp
+
+# -----------------------------
+# 💻 OS FILES
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# 🛠 EDITOR / IDE FILES
+# -----------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# -----------------------------
+# 🧪 TEST / COVERAGE
+# -----------------------------
+coverage
+
+# -----------------------------
+# 🐳 OPTIONAL (if using docker later)
+# -----------------------------
+docker-compose.override.yml
+
+# -----------------------------
+# 🔑 SECURITY (extra safety)
+# -----------------------------
+*.pem
+*.key
+
+implementation_plan.md
